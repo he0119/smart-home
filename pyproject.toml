@@ -7,7 +7,7 @@ readme = "README.md"
 license = { file = "LICENSE" }
 requires-python = ">=3.14.4"
 dependencies = [
-  "django>=6.1,<6.2",
+  "django>=6.1.4,<6.2",
   "strawberry-graphql-django>=0.96.3",
   "channels>=4.3.2",
   "channels-redis[cryptography]>=4.3.0",
